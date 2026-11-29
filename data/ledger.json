@@ -4386,14 +4386,14 @@
       "readings": "agree",
       "readings_fav": "MIN",
       "est_spread": 8.72,
-      "market_spread": 7.0,
+      "market_spread": 6.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_BAL_HOU": {
       "id": "2026_12_BAL_HOU",
@@ -4417,7 +4417,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_NO_CIN": {
       "id": "2026_12_NO_CIN",
@@ -4441,7 +4441,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_NYG_IND": {
       "id": "2026_12_NYG_IND",
@@ -4458,14 +4458,14 @@
       "readings": "agree",
       "readings_fav": "NYG",
       "est_spread": -4.66,
-      "market_spread": -5.5,
+      "market_spread": -4.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_NYJ_MIA": {
       "id": "2026_12_NYJ_MIA",
@@ -4482,14 +4482,14 @@
       "readings": "favor",
       "readings_fav": "NYJ",
       "est_spread": 1.0,
-      "market_spread": -5.5,
+      "market_spread": -6.0,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_TEN_JAX": {
       "id": "2026_12_TEN_JAX",
@@ -4506,14 +4506,14 @@
       "readings": "favor",
       "readings_fav": "TEN",
       "est_spread": 15.98,
-      "market_spread": 14.0,
+      "market_spread": 13.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_NE_LAC": {
       "id": "2026_12_NE_LAC",
@@ -4537,7 +4537,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_SEA_SF": {
       "id": "2026_12_SEA_SF",
@@ -4561,7 +4561,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_WAS_ARI": {
       "id": "2026_12_WAS_ARI",
@@ -4585,7 +4585,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_LV_CLE": {
       "id": "2026_12_LV_CLE",
@@ -4602,14 +4602,14 @@
       "readings": "favor",
       "readings_fav": "LV",
       "est_spread": 4.23,
-      "market_spread": 4.5,
+      "market_spread": 6.0,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     },
     "2026_12_CAR_TB": {
       "id": "2026_12_CAR_TB",
@@ -4633,8 +4633,8 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-11-28T10:44:30+00:00"
+      "saved_at": "2026-11-29T10:46:42+00:00"
     }
   },
-  "updated_at": "2026-11-28T10:44:30+00:00"
+  "updated_at": "2026-11-29T10:46:42+00:00"
 }
