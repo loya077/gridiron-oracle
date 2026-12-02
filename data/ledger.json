@@ -4679,7 +4679,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_CIN_CLE": {
       "id": "2026_13_CIN_CLE",
@@ -4696,14 +4696,14 @@
       "readings": "favor",
       "readings_fav": "CLE",
       "est_spread": -6.33,
-      "market_spread": -7.0,
+      "market_spread": -6.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_DET_ATL": {
       "id": "2026_13_DET_ATL",
@@ -4727,7 +4727,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_GB_NO": {
       "id": "2026_13_GB_NO",
@@ -4744,14 +4744,14 @@
       "readings": "favor",
       "readings_fav": "NO",
       "est_spread": -4.63,
-      "market_spread": -7.0,
+      "market_spread": -6.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_JAX_CHI": {
       "id": "2026_13_JAX_CHI",
@@ -4775,7 +4775,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_LAC_TB": {
       "id": "2026_13_LAC_TB",
@@ -4799,7 +4799,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_SF_NYG": {
       "id": "2026_13_SF_NYG",
@@ -4816,14 +4816,14 @@
       "readings": "agree",
       "readings_fav": "SF",
       "est_spread": -6.66,
-      "market_spread": -6.0,
+      "market_spread": -6.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_WAS_TEN": {
       "id": "2026_13_WAS_TEN",
@@ -4840,14 +4840,14 @@
       "readings": "favor",
       "readings_fav": "TEN",
       "est_spread": -7.56,
-      "market_spread": -5.5,
+      "market_spread": -4.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_MIA_DEN": {
       "id": "2026_13_MIA_DEN",
@@ -4864,14 +4864,14 @@
       "readings": "favor",
       "readings_fav": "MIA",
       "est_spread": 14.1,
-      "market_spread": 14.5,
+      "market_spread": 16.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_PHI_ARI": {
       "id": "2026_13_PHI_ARI",
@@ -4895,7 +4895,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_BUF_NE": {
       "id": "2026_13_BUF_NE",
@@ -4919,7 +4919,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_CAR_MIN": {
       "id": "2026_13_CAR_MIN",
@@ -4943,7 +4943,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_HOU_PIT": {
       "id": "2026_13_HOU_PIT",
@@ -4967,7 +4967,7 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     },
     "2026_13_DAL_SEA": {
       "id": "2026_13_DAL_SEA",
@@ -4991,8 +4991,8 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-01T11:59:56+00:00"
+      "saved_at": "2026-12-02T12:03:14+00:00"
     }
   },
-  "updated_at": "2026-12-01T11:59:56+00:00"
+  "updated_at": "2026-12-02T12:03:14+00:00"
 }
