@@ -4705,7 +4705,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "loss",
+      "score": "CIN 10, CLE 27"
     },
     "2026_13_DET_ATL": {
       "id": "2026_13_DET_ATL",
@@ -4729,7 +4731,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "win",
+      "score": "DET 20, ATL 12"
     },
     "2026_13_GB_NO": {
       "id": "2026_13_GB_NO",
@@ -4753,7 +4757,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "win",
+      "score": "GB 33, NO 20"
     },
     "2026_13_JAX_CHI": {
       "id": "2026_13_JAX_CHI",
@@ -4777,7 +4783,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "win",
+      "score": "JAX 9, CHI 27"
     },
     "2026_13_LAC_TB": {
       "id": "2026_13_LAC_TB",
@@ -4801,7 +4809,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "win",
+      "score": "LAC 12, TB 20"
     },
     "2026_13_SF_NYG": {
       "id": "2026_13_SF_NYG",
@@ -4825,7 +4835,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "win",
+      "score": "SF 33, NYG 23"
     },
     "2026_13_WAS_TEN": {
       "id": "2026_13_WAS_TEN",
@@ -4849,7 +4861,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "loss",
+      "score": "WAS 20, TEN 27"
     },
     "2026_13_MIA_DEN": {
       "id": "2026_13_MIA_DEN",
@@ -4873,7 +4887,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "win",
+      "score": "MIA 10, DEN 41"
     },
     "2026_13_PHI_ARI": {
       "id": "2026_13_PHI_ARI",
@@ -4897,7 +4913,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "loss",
+      "score": "PHI 38, ARI 39"
     },
     "2026_13_BUF_NE": {
       "id": "2026_13_BUF_NE",
@@ -4921,7 +4939,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "loss",
+      "score": "BUF 24, NE 26"
     },
     "2026_13_CAR_MIN": {
       "id": "2026_13_CAR_MIN",
@@ -4945,7 +4965,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "win",
+      "score": "CAR 17, MIN 30"
     },
     "2026_13_HOU_PIT": {
       "id": "2026_13_HOU_PIT",
@@ -4969,7 +4991,9 @@
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-06T10:46:37+00:00",
+      "outcome": "win",
+      "score": "HOU 10, PIT 13"
     },
     "2026_13_DAL_SEA": {
       "id": "2026_13_DAL_SEA",
@@ -4986,15 +5010,15 @@
       "readings": "agree",
       "readings_fav": "SEA",
       "est_spread": 9.07,
-      "market_spread": 7.0,
+      "market_spread": 6.5,
       "settings": {
         "influence": 0,
         "w_astro": 25,
         "w_num": 75
       },
       "source": "live",
-      "saved_at": "2026-12-06T10:46:37+00:00"
+      "saved_at": "2026-12-07T11:04:08+00:00"
     }
   },
-  "updated_at": "2026-12-06T10:46:37+00:00"
+  "updated_at": "2026-12-07T11:04:08+00:00"
 }
