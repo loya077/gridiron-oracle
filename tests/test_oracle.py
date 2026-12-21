@@ -60,8 +60,21 @@ class TestRelations(unittest.TestCase):
     def test_score_max(self):
         perfect = {"born_day": 7, "life_path": 7, "pinnacle": 7, "animal": "Rat"}
         s = score_team(perfect, {"day": 11, "life_path": 11, "animal": "Ox"})
-        self.assertEqual(s["num"], 48)
+        self.assertEqual(s["num"], 24)  # the 7 pinnacle doesn't match 11, so it adds nothing
         self.assertEqual(s["astro"], 4)
+
+    def test_pinnacle_counts_only_on_exact_match(self):
+        def pin(n, day, lp):
+            t = {"born_day": 7, "life_path": 7, "pinnacle": n, "animal": "Rat"}
+            f = score_team(t, {"day": day, "life_path": lp, "animal": "Ox"})["factors"]
+            return sum(x["weighted"] for x in f if x["factor"] == "Pinnacle")
+        self.assertEqual(pin(3, 3, 7), 9)       # matches the day
+        self.assertEqual(pin(7, 3, 7), 9)       # matches the life path
+        self.assertEqual(pin(22, 22, 22), 18)   # matches both
+        self.assertEqual(pin(11, 3, 7), 0)      # no soulmate or master points
+        self.assertEqual(pin(33, 1, 2), 0)      # no master points
+        self.assertEqual(pin(4, 1, 7), 0)       # no friendly points
+        self.assertEqual(pin(9, 1, 11), 0)      # no enemy penalty
 
 
 class TestElo(unittest.TestCase):

@@ -159,7 +159,7 @@
       <div class="tablewrap"><table>
         <thead><tr><th>Team number</th><th>Against</th><th>Relationship</th><th class="r">Pts</th><th class="r">Wt</th><th class="r">Score</th></tr></thead>
         <tbody>${rows}
-          <tr class="tot"><td colspan="5">Numerology total (max 48)</td><td class="r">${sgn(r.num, 0)}</td></tr>
+          <tr class="tot"><td colspan="5">Numerology total</td><td class="r">${sgn(r.num, 0)}</td></tr>
           <tr><td>Animal <span class="muted">${prof.animal}</span></td><td>vs year <span class="muted">${g.gnums.animal}</span></td><td>${r.astro_rel}</td><td class="r">${sgn(r.astro, 0)}</td><td class="r"></td><td class="r ${r.astro > 0 ? "pos" : r.astro < 0 ? "neg" : ""}">${sgn(r.astro, 0)}</td></tr>
           <tr class="tot"><td colspan="5">Readings score <span class="muted small">(${S.settings.w_astro}/10 × ${r.astro}/4 + ${S.settings.w_num}/10 × ${r.num}/48 × 2)</span></td><td class="r read-ink">${val.toFixed(2)}</td></tr>
         </tbody></table></div>`;
@@ -310,7 +310,7 @@
       <div class="panel">
         ${slider("influence", "Readings influence", "0 = strength + home field only (the default, because readings didn't improve accuracy in testing). At 100, λ = 0.3 per point of readings difference.", "inf")}
         ${slider("w_astro", "Astrology weight", "Weight of the team animal vs. year animal score.")}
-        ${slider("w_num", "Numerology weight", "Weight of the six weighted number comparisons.")}
+        ${slider("w_num", "Numerology weight", "Weight of the six weighted number comparisons. A pinnacle counts only when it exactly matches the game day or game life path.")}
         <div class="seg"><button id="reset">Reset to defaults (0 / 25 / 75)</button><span class="muted small" id="saved" style="align-self:center"></span></div>
       </div>
       <p class="note">The slate, game pages and backtest update as soon as you move a slider. The ledger saves picks with whatever settings are here when you run the weekly refresh.</p>`;

@@ -52,6 +52,7 @@ Profiles live in **`config/teams.json`**:
 ```
 
 - Numbers must be 1–9, 11, 22 or 33. Animals must be one of Rat, Ox, Tiger, Cat, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog, Pig.
+- A pinnacle counts only when it exactly matches the game day or game life path (+9 each); anything else is 0.
 - When a team enters a new pinnacle, change `pinnacle`, save, and run `make refresh`. Refresh checks the file and tells you exactly what's wrong if a value is invalid.
 - `aliases` maps abbreviations in the data file to these keys (`LA` → `LAR` for the Rams, plus older codes).
 
